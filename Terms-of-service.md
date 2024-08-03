@@ -1,0 +1,1 @@
+By using or paying for DonateMe's services,you agree to these terms.Any major changes to these terms will be notified through a prominent notice on https://dannyxx789.serv00.net at least one month before the change of application.If you wish to exercise your right to reject such changes,you should stop using the service
