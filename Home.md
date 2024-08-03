@@ -1,1 +1,1 @@
-Welcome to the privacy wiki!
+Thank you for using DonateMe service
