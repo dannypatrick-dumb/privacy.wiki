@@ -1,0 +1,1 @@
+The terms shall be construed in accordance with and governed by the substantive laws of the Republic of Poland.
